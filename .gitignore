@@ -1,0 +1,99 @@
+# ===========================================
+# PyYAML & Dataset Configuration
+# ===========================================
+# Keep data.yaml if it's essential config, otherwise comment out
+# data.yaml
+
+# ===========================================
+# Dataset Images & Videos
+# ===========================================
+grape.v1i.yolov8/datasets/
+grape.v1i.yolov8/train/
+grape.v1i.yolov8/valid/
+grape.v1i.yolov8/test/
+grape.v1i.yolov8/test/images/
+grape.v1i.yolov8/test/labels/
+grape.v1i.yolov8/test_py_x/
+
+# ===========================================
+# Deep Learning Model Weights (.pt, .onnx, .pth, .h5, .pb)
+# ===========================================
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+*.pkl
+*.pth.tar
+grape.v1i.yolov8/*.pt
+
+# ===========================================
+# ROS Bag Files
+# ===========================================
+*.bag
+*.bag.active
+
+# ===========================================
+# Python Cache & Bytecode
+# ===========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# ===========================================
+# Virtual Environments
+# ===========================================
+venv/
+env/
+.venv/
+ENV/
+grape_env/
+
+# ===========================================
+# IDE & Editor Cache
+# ===========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===========================================
+# Jupyter Notebook Cache
+# ===========================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===========================================
+# YOLO Training Runs Output
+# ===========================================
+grape.v1i.yolov8/runs/
+
+# ===========================================
+# Debug Images & Outputs
+# ===========================================
+*.png
+*.jpg
+*.jpeg
+!grape.v1i.yolov8/tools/
+debug_binary.png
+skeleton_debug.png
+
+# ===========================================
+# Zip Archives (Keep if needed, otherwise ignore)
+# ===========================================
+*.zip
+
+# ===========================================
+# Labels Cache
+# ===========================================
+*.cache
+grape.v1i.yolov8/**/labels.cache

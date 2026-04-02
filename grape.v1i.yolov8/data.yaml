@@ -1,0 +1,13 @@
+train: D:/YOLO_Projects/grape_dataset/grape.v1i.yolov8/train/images
+val: D:/YOLO_Projects/grape_dataset/grape.v1i.yolov8/valid/images
+test: D:/YOLO_Projects/grape_dataset/grape.v1i.yolov8/test/images
+
+nc: 7
+names: ['Conical_shape_black', 'Conical_shape_purplish_red', 'Conical_shape_red', 'Cylindrical_shape_black', 'Cylindrical_shape_grean', 'Cylindrical_shape_purplish_red', 'Cylindrical_shape_red']
+
+roboflow:
+  workspace: zx-spoin
+  project: grape-vluua
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/zx-spoin/grape-vluua/dataset/1
