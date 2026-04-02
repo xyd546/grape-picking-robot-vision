@@ -84,8 +84,9 @@ grape.v1i.yolov8/runs/
 *.jpg
 *.jpeg
 !grape.v1i.yolov8/tools/
-debug_binary.png
-skeleton_debug.png
+# Debug files in root - uncomment if needed
+# debug_binary.png
+# skeleton_debug.png
 
 # ===========================================
 # NumPy Arrays & Binary Data (Tuning Results)
