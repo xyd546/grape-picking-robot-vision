@@ -88,6 +88,14 @@ debug_binary.png
 skeleton_debug.png
 
 # ===========================================
+# NumPy Arrays & Binary Data (Tuning Results)
+# ===========================================
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# ===========================================
 # Zip Archives (Keep if needed, otherwise ignore)
 # ===========================================
 *.zip
